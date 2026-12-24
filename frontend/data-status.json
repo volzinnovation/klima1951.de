@@ -22,7 +22,7 @@
     }
   ],
   "city_outputs": {
-    "all_years_total_bytes": 222035041,
+    "all_years_total_bytes": 222043352,
     "complete_city_outputs": 60,
     "configured_cities": 60,
     "missing_city_outputs": 0,
@@ -39,12 +39,12 @@
     "cities_json": {
       "bytes": 5258,
       "exists": true,
-      "modified_at_utc": "2026-12-23T10:07:25.680035+00:00",
+      "modified_at_utc": "2026-12-24T10:07:26.772955+00:00",
       "path": "misc/cities.json"
     }
   },
   "freshness": {
-    "as_of_utc": "2026-12-23T10:08:12.564723+00:00",
+    "as_of_utc": "2026-12-24T10:08:15.493403+00:00",
     "detail": "Alle Stadt-Statistiken und HYRAS-Metriken reichen bis zum erwarteten vollstaendigen Jahr 2025.",
     "expected_latest_complete_year": 2025,
     "freshness_grace_days": 45,
@@ -63,37 +63,37 @@
     "stats_latest_complete_year": 2025,
     "status": "ok"
   },
-  "generated_at_utc": "2026-12-23T10:08:12.564723+00:00",
+  "generated_at_utc": "2026-12-24T10:08:15.493403+00:00",
   "hyras": {
     "files": [
       {
-        "bytes": 110036583,
+        "bytes": 110301077,
         "exists": true,
-        "modified_at_utc": "2026-12-23T10:07:42.845146+00:00",
+        "modified_at_utc": "2026-12-24T10:07:45.072402+00:00",
         "path": "data/hyras/hurs_hyras_1_2026_v6-1_de.nc"
       },
       {
-        "bytes": 48317650,
+        "bytes": 48600616,
         "exists": true,
-        "modified_at_utc": "2026-12-23T10:07:41.436125+00:00",
+        "modified_at_utc": "2026-12-24T10:07:43.637400+00:00",
         "path": "data/hyras/pr_hyras_1_2026_v6-1_de.nc"
       },
       {
-        "bytes": 63161467,
+        "bytes": 63321272,
         "exists": true,
-        "modified_at_utc": "2026-12-23T10:07:39.635097+00:00",
+        "modified_at_utc": "2026-12-24T10:07:41.802327+00:00",
         "path": "data/hyras/tas_hyras_1_2026_v6-1_de.nc"
       },
       {
-        "bytes": 75709534,
+        "bytes": 75888408,
         "exists": true,
-        "modified_at_utc": "2026-12-23T10:07:40.680113+00:00",
+        "modified_at_utc": "2026-12-24T10:07:42.867370+00:00",
         "path": "data/hyras/tasmax_hyras_1_2026_v6-1_de.nc"
       },
       {
-        "bytes": 74498285,
+        "bytes": 74665161,
         "exists": true,
-        "modified_at_utc": "2026-12-23T10:07:38.722083+00:00",
+        "modified_at_utc": "2026-12-24T10:07:40.870299+00:00",
         "path": "data/hyras/tasmin_hyras_1_2026_v6-1_de.nc"
       }
     ],
